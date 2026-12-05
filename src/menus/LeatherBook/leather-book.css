@@ -1,0 +1,59 @@
+.leather-scene {
+  perspective: 2600px;
+}
+
+.leather-cover-texture {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(0, 0, 0, 0.35) 1px, transparent 0);
+  background-size: 6px 6px;
+  background-position: 0 0, 3px 3px;
+}
+
+.leather-stitching {
+  border: 1.5px dashed rgba(212, 175, 55, 0.45);
+}
+
+/* Left & Right Open Book Pages with Center Spine Shading */
+.parchment-left {
+  background-image: linear-gradient(
+    to left,
+    rgba(0, 0, 0, 0.18) 0%,
+    rgba(0, 0, 0, 0.05) 5%,
+    transparent 18%
+  );
+}
+
+.parchment-right {
+  background-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.18) 0%,
+    rgba(0, 0, 0, 0.05) 5%,
+    transparent 18%
+  );
+}
+
+/* Realistic Two-Sided 3D Flipping Page */
+.flip-sheet {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 50%;
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  pointer-events: none;
+  z-index: 40;
+}
+
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.flip-face-back {
+  transform: rotateY(180deg);
+}

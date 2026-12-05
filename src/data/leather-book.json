@@ -1,0 +1,190 @@
+{
+  "config": {
+    "restaurantName": "AURUM & OAK",
+    "tagline": "Modern Wood-Fired Gastronomy • Est. 2024",
+    "logoUrl": "assets/leather-book/default-crest.svg",
+    "defaultModalTransition": "editorial-unveil",
+    "bookTheme": {
+      "leatherColor": "#2B1810",
+      "leatherSecondary": "#180D08",
+      "foilAccentColor": "#D4AF37",
+      "paperColor": "#F6F1E7"
+    }
+  },
+  "pages": [
+    {
+      "pageNumber": 1,
+      "sectionTitle": "Signatures & Wood-Fired Mains",
+      "sectionNote": "Dishes marked ✦ feature interactive visual showcases.",
+      "items": [
+        {
+          "id": "wagyu-smash",
+          "name": "The Aurelia Dry-Aged Wagyu Burger",
+          "price": "$34",
+          "dietary": "Signature",
+          "description": "45-day dry-aged A5 Wagyu, black truffle aioli, cave gruyère, caramelized shallot jam, toasted brioche.",
+          "isFeatured": true,
+          "transitionStyle": "platter-levitate",
+          "media": "https://pexels.com",
+          "chefNote": "Seared over white oak embers and finished with torched 24-month cave-aged gruyère and shaved black Périgord truffle.",
+          "highlights": [
+            "45-Day Dry-Aged A5 Wagyu",
+            "Black Truffle & Confit Garlic Aioli",
+            "Toasted Bone-Marrow Brioche"
+          ]
+        },
+        {
+          "id": "royal-dum-biryani",
+          "name": "Saffron & Smoked Lamb Shank Biryani",
+          "price": "$42",
+          "dietary": "Slow-Cooked",
+          "description": "Aged Himalayan basmati sealed under puff pastry with Kashmiri saffron, crispy shallots, and braised lamb shank.",
+          "isFeatured": true,
+          "transitionStyle": "editorial-unveil",
+          "media": "https://pexels.com",
+          "chefNote": "Sealed under flaky pastry and slow-steamed over low embers so Pampore saffron oils infuse every grain of aged basmati.",
+          "highlights": [
+            "Grade-A Kashmiri Saffron Cream",
+            "24-Hour Spice-Marinated Lamb",
+            "2-Year Aged Himalayan Basmati"
+          ]
+        },
+        {
+          "id": "ember-sea-bass",
+          "name": "Cedar-Planked Chilean Sea Bass",
+          "price": "$48",
+          "dietary": "Gluten-Free",
+          "description": "Miso-glazed wild sea bass, charred baby bok choy, yuzu beurre blanc, crispy leek threads.",
+          "isFeatured": false,
+          "media": "https://pexels.com"
+        },
+        {
+          "id": "truffle-risotto",
+          "name": "Wild Chanterelle & Parmigiano Risotto",
+          "price": "$32",
+          "dietary": "Vegetarian",
+          "description": "Acquerello carnaroli rice, foraged golden chanterelles, 36-month Parmigiano-Reggiano, white truffle oil.",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "sectionTitle": "Botanical Elixirs & Zero-Proof",
+      "sectionNote": "Cold-pressed daily using seasonal orchard fruits and house botanicals.",
+      "items": [
+        {
+          "id": "blood-orange-elixir",
+          "name": "Smoked Blood Orange & Cardamom Nectar",
+          "price": "$16",
+          "dietary": "Zero-Proof",
+          "description": "Sicilian Moro blood orange, crushed green cardamom pods, charred rosemary smoke, wildflower honey.",
+          "isFeatured": true,
+          "transitionStyle": "polaroid-drop",
+          "media": "https://pexels.com",
+          "chefNote": "Cold-pressed at dawn and smoked tableside under a glass cloche with torched garden rosemary.",
+          "highlights": [
+            "Fresh Sicilian Moro Blood Orange",
+            "Toasted Green Cardamom Infusion",
+            "Tableside Rosemary Smoke"
+          ]
+        },
+        {
+          "id": "yuzu-matcha-fizz",
+          "name": "Ceremonial Yuzu & White Peach Spritz",
+          "price": "$15",
+          "dietary": "Vegan",
+          "description": "Kochi yuzu juice, grilled white peach purée, cold-whisked Uji matcha float, botanical tonic.",
+          "isFeatured": false,
+          "media": "https://pexels.com"
+        },
+        {
+          "id": "hibiscus-ginger",
+          "name": "Charred Pineapple & Hibiscus Cooler",
+          "price": "$14",
+          "dietary": "House Favorite",
+          "description": "Wood-grilled pineapple nectar, crimson hibiscus reduction, cold-pressed ginger, lime leaf.",
+          "isFeatured": false
+        },
+        {
+          "id": "espresso-tonic",
+          "name": "Single-Origin Cold Brew & Blood Fig",
+          "price": "$15",
+          "dietary": "Caffeinated",
+          "description": "18-hour Ethiopian cold brew, black mission fig syrup, aromatic quinine tonic, expressed orange peel.",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "sectionTitle": "Artisanal Desserts & Pastry",
+      "sectionNote": "Prepared to order by our pastry atelier.",
+      "items": [
+        {
+          "id": "espresso-tiramisu",
+          "name": "Tableside Smoked Espresso Tiramisu",
+          "price": "$18",
+          "dietary": "Signature",
+          "description": "Mascarpone sabayon, single-origin ristretto soaked savoiardi, 72% Valrhona cocoa dust.",
+          "isFeatured": true,
+          "transitionStyle": "editorial-unveil",
+          "media": "https://pexels.com",
+          "chefNote": "Dusted tableside with single-estate cocoa and infused with light cherrywood smoke.",
+          "highlights": [
+            "72% Valrhona Guanaja Cocoa",
+            "Whipped Aged Mascarpone",
+            "Single-Origin Ristretto Soak"
+          ]
+        },
+        {
+          "id": "burnt-basque",
+          "name": "Saffron Honey Burnt Basque Cheesecake",
+          "price": "$17",
+          "dietary": "Vegetarian",
+          "description": "Caramelized custard center, wildflower blossom honey glaze, roasted pistachio crumble.",
+          "isFeatured": false
+        },
+        {
+          "id": "valrhona-tart",
+          "name": "Salted Miso & Dark Chocolate Tart",
+          "price": "$19",
+          "dietary": "Contains Nuts",
+          "description": "Crisp cacao sablé shell, white miso caramel, toasted hazelnut praline, gold leaf.",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "sectionTitle": "Sommelier & Cask Reserves",
+      "sectionNote": "Curated pairings from small-batch vineyards and heritage distilleries.",
+      "items": [
+        {
+          "id": "single-malt-flight",
+          "name": "Highland Cask Reserve Flight",
+          "price": "$45",
+          "dietary": "Sommelier Pick",
+          "description": "Three 1oz pours aged in Oloroso sherry, bourbon, and virgin oak casks with dark chocolate bark.",
+          "isFeatured": false
+        },
+        {
+          "id": "barolo-pour",
+          "name": "2018 Barolo Riserva — Piedmont, Italy",
+          "price": "$36",
+          "dietary": "Coravin Pour",
+          "description": "Dried rose petal, wild cherry, leather, and truffle notes with structured tannins.",
+          "isFeatured": false
+        },
+        {
+          "id": "vintage-champagne",
+          "name": "Blanc de Blancs Grand Cru Brut",
+          "price": "$38",
+          "dietary": "Chilled",
+          "description": "100% Chardonnay from Côte des Blancs; brioche, crisp green apple, and mineral chalk finish.",
+          "isFeatured": false
+        }
+      ]
+    }
+  ]
+}

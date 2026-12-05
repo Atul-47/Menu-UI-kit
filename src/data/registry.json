@@ -1,0 +1,17 @@
+[
+  {
+    "id": "leather-book",
+    "title": "The Tactile Leather Menu Book",
+    "subtitle": "Fine Dining • Steakhouse • Tasting Rooms",
+    "route": "/leather-book",
+    "description": "An embossed full-grain leather portfolio that opens with 3D perspective page turns and reveals interactive ingredient breakdowns for signature dishes.",
+    "previewGradient": "from-[#2B1810] via-[#1C0F0A] to-[#0B0B0C]",
+    "accentColor": "#D4AF37",
+    "badges": [
+      "📖 3D Page-Turn Book",
+      "🍔 Layered Dish Breakdown",
+      "🍹 Botanical Orbit",
+      "🏷️ White-Label Config"
+    ]
+  }
+]
