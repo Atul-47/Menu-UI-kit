@@ -1,0 +1,57 @@
+{
+  "cafeName": "The Corner Roastery",
+  "currency": "$",
+  "operatingHours": {
+    "open": 7,
+    "close": 19
+  },
+  "itemsPerPage": 4,
+  "slots": [
+    {
+      "id": "breakfast",
+      "title": "Morning & Breakfast",
+      "subtitle": "Freshly baked & brewed to order",
+      "startHour": 7,
+      "endHour": 11,
+      "badge": "7 AM",
+      "items": [
+        { "id": "b1", "name": "Brioche French Toast", "price": "11.50", "note": "Maple mascarpone, toasted pecans" },
+        { "id": "b2", "name": "Cardamom Oat Latte", "price": "5.25", "note": "Double espresso, crushed green cardamom" },
+        { "id": "b3", "name": "Smashed Avocado Tartine", "price": "10.75", "note": "Sourdough, pickled shallots, chili flakes" },
+        { "id": "b4", "name": "Shakshuka Skillet", "price": "13.00", "note": "Poached eggs, spiced tomato, crusty bread" },
+        { "id": "b5", "name": "Almond Croissant", "price": "4.75", "note": "Twice-baked with house frangipane" },
+        { "id": "b6", "name": "Cold Brew Tonic", "price": "5.50", "note": "Single-origin concentrate, blood orange" }
+      ]
+    },
+    {
+      "id": "lunch",
+      "title": "Afternoon & Lunch",
+      "subtitle": "Hearty sandwiches, bowls & warm plates",
+      "startHour": 11,
+      "endHour": 16,
+      "badge": "11 AM",
+      "items": [
+        { "id": "l1", "name": "Roasted Turkey Panini", "price": "13.50", "note": "Aged brie, fig jam, arugula on ciabatta" },
+        { "id": "l2", "name": "Harvest Grain Bowl", "price": "12.75", "note": "Farro, roasted squash, tahini lemon dressing" },
+        { "id": "l3", "name": "Heirloom Tomato Bisque", "price": "9.50", "note": "Served with gruyere sourdough toastie" },
+        { "id": "l4", "name": "Wild Mushroom Flatbread", "price": "14.00", "note": "Truffle ricotta, thyme, caramelized onion" },
+        { "id": "l5", "name": "Iced Matcha Lemonade", "price": "5.75", "note": "Ceremonial grade matcha, Meyer lemon" }
+      ]
+    },
+    {
+      "id": "evening",
+      "title": "Evening Bites & Pour-Overs",
+      "subtitle": "Light fare & decaf craft selections",
+      "startHour": 16,
+      "endHour": 19,
+      "badge": "4 PM",
+      "items": [
+        { "id": "e1", "name": "Artisanal Cheese & Fig Board", "price": "16.50", "note": "Three local cheeses, honeycomb, walnuts" },
+        { "id": "e2", "name": "Spiced Chai Affogato", "price": "6.50", "note": "Vanilla bean gelato, hot masala chai" },
+        { "id": "e3", "name": "Warm Olive & Herb Focaccia", "price": "8.00", "note": "Whipped roasted garlic butter" },
+        { "id": "e4", "name": "Dark Chocolate Tart", "price": "7.25", "note": "70% single-estate cacao, flaky sea salt" },
+        { "id": "e5", "name": "Chamomile Honey Cortado", "price": "5.00", "note": "Swiss-water decaf, infused wildflower honey" }
+      ]
+    }
+  ]
+}

@@ -13,5 +13,20 @@
       "🍹 Botanical Orbit",
       "🏷️ White-Label Config"
     ]
+  },
+  {
+    "id": "chalkboard",
+    "title": "The Time-Shifting Cafe Chalkboard",
+    "subtitle": "Artisan Cafes • Bistros • All-Day Bakeries",
+    "route": "/chalkboard",
+    "description": "A wall-mounted slate chalkboard on warm brick that automatically shifts menus across breakfast, lunch, and evening hours with a testable retro counter clock.",
+    "previewGradient": "from-[#5B2E1F] via-[#252729] to-[#1B1D1E]",
+    "accentColor": "#F3E5AB",
+    "badges": [
+      "🕰️ Time-Aware Menu Slots",
+      "🪧 Hanging Closed Sign",
+      "📄 Paginated Chalk Board",
+      "⚙️ JSON Schedule Config"
+    ]
   }
 ]
